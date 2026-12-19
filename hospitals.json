@@ -1,0 +1,98 @@
+[
+ {
+  "id": "premier-health",
+  "name": "Premier Health",
+  "place": "Dayton / Troy area, Ohio",
+  "fhirBase": "https://rx.premierhealthpartners.org/fhir/PREMIER/api/FHIR/R4"
+ },
+ {
+  "id": "kettering-health",
+  "name": "Kettering Health",
+  "place": "Dayton area, Ohio",
+  "fhirBase": "https://KHNARR.KETTHEALTH.COM/FHIR-PROD/api/FHIR/R4"
+ },
+ {
+  "id": "dayton-childrens",
+  "name": "Dayton Children's Hospital",
+  "place": "Dayton, Ohio",
+  "fhirBase": "https://appprd.childrensdayton.org/interconnect-prd-fhir/HOME/api/FHIR/R4"
+ },
+ {
+  "id": "wilson-health",
+  "name": "Wilson Health",
+  "place": "Sidney, Ohio",
+  "fhirBase": "https://ihismufhir.osumc.edu/fhir-prd/api/FHIR/R4"
+ },
+ {
+  "id": "reid-health",
+  "name": "Reid Health",
+  "place": "Richmond, Indiana",
+  "fhirBase": "https://epicproxy.et1220.epichosted.com/FHIRProxy/api/FHIR/R4"
+ },
+ {
+  "id": "mercy-health",
+  "name": "Mercy Health",
+  "place": "Ohio",
+  "fhirBase": "https://carepath.health-partners.org/Proxy-FHIR/MYCHART/api/FHIR/R4"
+ },
+ {
+  "id": "ohiohealth",
+  "name": "OhioHealth",
+  "place": "Columbus, Ohio",
+  "fhirBase": "https://ccpintconfg.ohiohealth.com/Interconnect-PRD-OAUTH2/api/FHIR/R4"
+ },
+ {
+  "id": "osumc",
+  "name": "Ohio State Wexner Medical Center",
+  "place": "Columbus, Ohio",
+  "fhirBase": "https://ihismufhir.osumc.edu/fhir-prd/api/FHIR/R4"
+ },
+ {
+  "id": "nationwide-childrens",
+  "name": "Nationwide Children's Hospital",
+  "place": "Columbus, Ohio",
+  "fhirBase": "https://hkc.nationwidechildrens.org/FHIR/MYCHART/api/FHIR/R4"
+ },
+ {
+  "id": "uc-health",
+  "name": "UC Health",
+  "place": "Cincinnati, Ohio",
+  "fhirBase": "https://epic-soap.uchealth.com/FHIRProxy/api/FHIR/R4"
+ },
+ {
+  "id": "trihealth",
+  "name": "TriHealth",
+  "place": "Cincinnati, Ohio",
+  "fhirBase": "https://epicscripts.trihealth.com/fhirproxy/HOME/api/FHIR/R4"
+ },
+ {
+  "id": "cleveland-clinic",
+  "name": "Cleveland Clinic",
+  "place": "Cleveland, Ohio",
+  "fhirBase": "https://api.ccf.org/mu/api/FHIR/R4"
+ },
+ {
+  "id": "metrohealth-oh",
+  "name": "MetroHealth",
+  "place": "Cleveland, Ohio",
+  "fhirBase": "https://fhir.metrohealth.org/fhir_prd/api/FHIR/R4"
+ },
+ {
+  "id": "summa-health",
+  "name": "Summa Health",
+  "place": "Akron, Ohio",
+  "fhirBase": "https://epicproxy.et1289.epichosted.com/FHIRProxy/api/FHIR/R4"
+ },
+ {
+  "id": "promedica",
+  "name": "ProMedica",
+  "place": "Toledo, Ohio",
+  "fhirBase": "https://fhir.promedica.org/FHIR/MYCHART/api/FHIR/R4"
+ },
+ {
+  "id": "akron-childrens",
+  "name": "Akron Children's",
+  "place": "Akron, Ohio",
+  "fhirBase": "https://haiku-canto-prod.chmca.org/ARR-FHIR-PRD/api/FHIR/R4"
+ }
+]
